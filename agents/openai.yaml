@@ -1,0 +1,4 @@
+interface:
+  display_name: "EIS Activation Energy"
+  short_description: "Fit variable-temperature EIS and deliver PNG figures plus an HTML report."
+  default_prompt: "Use $eis-activation-energy to fit my variable-temperature EIS data and produce Nyquist, Arrhenius, comparison figures, and an HTML report."
